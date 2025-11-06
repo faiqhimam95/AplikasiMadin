@@ -1,0 +1,6 @@
+# Abaikan file database SQLite
+/core/*.sqlite
+
+# Abaikan file cache dan file OS
+.DS_Store
+*.bak
